@@ -1,0 +1,45 @@
+body{
+  margin:0;
+  font-family:Arial;
+  color:white;
+}
+
+header{
+  position:absolute;
+  width:100%;
+  display:flex;
+  justify-content:space-between;
+  padding:20px 40px;
+}
+
+.logo{width:100px;}
+
+.btn{
+  background:#e50914;
+  color:white;
+  border:none;
+  padding:8px 16px;
+}
+
+.hero{
+  height:100vh;
+  width: 100;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+}
+
+.content h1{font-size:40px;}
+
+.form input{
+  padding:10px;
+  width:250px;
+}
+
+.form button{
+  padding:10px 20px;
+  background:#e50914;
+  border:none;
+  color:white;
+}
